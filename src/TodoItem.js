@@ -13,7 +13,7 @@ function TodoItem({ todo, toggleComplete, deleteTodo }) {
         {todo.text}
       </span>
       <button onClick={() => deleteTodo(todo.id)}>
-        Delete
+        Delete2
       </button>
     </div>
   );
